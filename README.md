@@ -7,8 +7,6 @@ Efficient inventory management is critical for gas stations to balance the cost 
 **Key Result:**  
 The analysis confirmed that the capital investment is financially viable, yielding a projected **Net Present Value (NPV) ROI of 30.6%** over a 5-year horizon, while significantly reducing the frequency of fuel shortages.
 
-Replace the input CSV paths in the notebook with your own datasets.
-
 ## 🔒 Data Privacy Notice
 
 **Note on Dataset:**  
